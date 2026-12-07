@@ -77,6 +77,19 @@
   opacity: .85;
 }
 
-@media (max-width: 700px) {
-  .timeline { margin-top: 0; }
+/* ---- Mobil og nettbrett: overskrift → tidslinjen → tekst */
+@media (max-width: 800px) {
+  .inner {
+    flex-direction: column;
+    gap: 0;
+  }
+  .text      { display: contents; }
+  .title     { order: 0; }
+  .timeline {
+    order: 1;
+    flex: none;
+    align-self: stretch;
+    margin: 0 0 var(--space-l);
+  }
+  .text p    { order: 2; }
 }
