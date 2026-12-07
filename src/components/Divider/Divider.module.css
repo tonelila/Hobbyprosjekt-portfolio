@@ -1,0 +1,51 @@
+/* Bildene er SVG-er med preserveAspectRatio="none",
+   så de strekker seg til full bredde uansett skjermstørrelse. */
+.waves img,
+.torn img,
+.ribbonWave {
+  display: block;
+  width: 100%;
+}
+
+.waves img { height: 200px; }
+.torn img  { height: 150px; }
+
+/* ---- Bølge, blondebånd og sløyfe (Verv → Kontakt) ---- */
+.ribbon {
+  background: var(--color-cream);    /* samme som Verv over */
+}
+
+.ribbonWave {
+  height: 80px;
+}
+
+.band {
+  position: relative;
+  height: 150px;
+  margin-top: -1px;                  /* skjuler en hårfin glipe mellom bildene */
+  background: var(--color-sage-dark); /* samme som toppen av Kontakt */
+}
+
+.lace {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 30px;
+  height: 44px;
+  background: url('../../assets/dividers/lace-band.svg') repeat-x;
+}
+
+.bow {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 140px;
+  height: auto;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 600px) {
+  .waves img { height: 120px; }
+  .torn img  { height: 100px; }
+  .bow       { width: 110px; }
+}

@@ -1,8 +1,17 @@
 .folder {
   position: relative;
+  display: block;
+  width: 100%;
   aspect-ratio: 1 / .85;
   perspective: 600px;   /* gjør 3D-effekten synlig */
   cursor: pointer;
+  /* nullstill standard knappestil */
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
 }
 
 .back {
@@ -68,7 +77,17 @@
 .label { font-weight: 600; font-size: 1.1rem; }
 .meta  { font-family: var(--font-mono); font-size: .75rem; opacity: .7; }
 
-/* hover: mappa åpner seg og papirene løftes opp */
-.folder:hover .front      { transform: rotateX(-28deg); }
-.folder:hover .paper      { top: -10%; }
-.folder:hover .paperBack  { top: 0; }
+/* hover og åpen mappe: mappa åpner seg og papirene løftes opp */
+.folder:hover .front,
+.open .front      { transform: rotateX(-28deg); }
+.folder:hover .paper,
+.open .paper      { top: -10%; }
+.folder:hover .paperBack,
+.open .paperBack  { top: 0; }
+
+/* tydelig fokusring når man navigerer med tastatur */
+.folder:focus-visible {
+  outline: 2px solid var(--color-cream);
+  outline-offset: 6px;
+  border-radius: 12px;
+}

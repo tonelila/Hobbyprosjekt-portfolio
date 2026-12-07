@@ -1,0 +1,76 @@
+.contact {
+  background: linear-gradient(180deg, var(--color-sage-dark), var(--color-sage-deep));
+  color: var(--color-cream);
+  padding: var(--space-l) var(--space-l) 80px;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.intro {
+  flex: 1 1 420px;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: var(--space-m);
+}
+
+.intro p {
+  max-width: 45ch;
+  font-size: 1.05rem;
+  margin-bottom: var(--space-l);
+}
+
+.email {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: var(--color-cream);
+}
+
+.links {
+  flex: 0 1 340px;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-mono);
+  font-size: .9rem;
+  border-top: 1px solid rgb(255 247 241 / .35);
+}
+
+.links a {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid rgb(255 247 241 / .35);
+  color: var(--color-cream);
+  text-decoration: none;
+  transition: padding .2s;
+}
+
+.links a:hover {
+  padding-left: 8px;   /* lenka «skyves» litt inn ved hover */
+}
+
+.note {
+  margin-top: 12px;
+  font-size: .75rem;
+  opacity: .9;
+}
+
+.footer {
+  max-width: 1100px;
+  margin: var(--space-xl) auto 0;
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  opacity: .85;
+}

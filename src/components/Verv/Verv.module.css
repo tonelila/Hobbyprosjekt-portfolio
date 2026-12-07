@@ -1,0 +1,82 @@
+.verv {
+  background: var(--color-cream);
+  padding: 40px var(--space-l) 80px;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+}
+
+.text {
+  flex: 1.1 1 440px;
+  min-width: 0;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  margin-bottom: var(--space-l);
+}
+
+.text p {
+  max-width: 58ch;
+  font-size: 1.05rem;
+  margin-bottom: var(--space-m);
+}
+
+/* tidslinjen: en stiplet strek med prikker */
+.timeline {
+  flex: .9 1 320px;
+  align-self: flex-start;
+  list-style: none;
+  margin-top: 88px;
+  padding: 0 0 0 24px;
+  border-left: 2px dashed var(--color-rose);
+}
+
+.item {
+  position: relative;
+  padding: 0 0 28px 8px;
+}
+
+.dot {
+  position: absolute;
+  left: -33px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-rose);
+  border: 3px solid var(--color-cream);
+}
+
+.dot[data-highlight="current"]  { background: var(--color-accent); }
+.dot[data-highlight="exchange"] { background: var(--color-sage); }
+
+.when {
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  color: var(--color-accent-dark);
+}
+
+.role {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 2px 0 4px;
+}
+
+.roleText {
+  max-width: 45ch;
+  font-size: .9rem;
+  opacity: .85;
+}
+
+@media (max-width: 700px) {
+  .timeline { margin-top: 0; }
+}

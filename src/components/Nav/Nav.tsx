@@ -3,6 +3,7 @@ import styles from './Nav.module.css'
 const links = [
   { label: 'prosjekter', href: '#prosjekter' },
   { label: 'om meg', href: '#om-meg' },
+  { label: 'verv', href: '#verv' },
   { label: 'kontakt', href: '#kontakt' },
 ]
 

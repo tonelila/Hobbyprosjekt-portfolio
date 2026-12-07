@@ -15,7 +15,7 @@ function Hero() {
         Hei, jeg er <em>Tone-Lill.</em>
         </h1>
         <p className={styles.subtitle}>
-        Informatikkstudent ved NTNU med fokus på interaksjonsdesign.
+        Informatikkstudent på fjerde året ved NTNU, med fokus på interaksjonsdesign.
         </p>
         <ul className={styles.chips}>
           {skills.map((skill) => <li key={skill}>{skill}</li>)}

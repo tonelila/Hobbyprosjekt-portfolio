@@ -40,6 +40,7 @@
 .title em {
   color: var(--color-accent);
   font-weight: 500;
+  white-space: nowrap;   /* hindrer at «Tone-Lill» deles ved bindestreken */
 }
 
 .chips {

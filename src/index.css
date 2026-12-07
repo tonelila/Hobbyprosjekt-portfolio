@@ -8,6 +8,8 @@
   --color-accent-dark: #8a4636;
   --color-rose: #d9927e;
   --color-sage: #7d876e;
+  --color-sage-dark: #6b755f;   /* toppen av kontaktseksjonen */
+  --color-sage-deep: #566048;   /* bunnen av kontaktseksjonen */
 
  /* Fonter */
   --font-heading: "Cormorant Garamond", Georgia, serif;
@@ -41,3 +43,8 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+/* myk rulling når man klikker i menyen */
+html { scroll-behavior: smooth; }
+
+/* så den sticky menyen ikke dekker overskriftene etter et klikk */
+section[id] { scroll-margin-top: 90px; }

@@ -1,0 +1,91 @@
+.card {
+  background: var(--color-cream);
+  color: var(--color-text);
+  border-radius: 14px;
+  padding: var(--space-l);
+  box-shadow: 0 12px 24px rgb(40 10 5 / .25);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-s);
+  font-family: var(--font-mono);
+  font-size: .8rem;
+  color: var(--color-accent-dark);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1.15;
+  margin: var(--space-s) 0 12px;
+}
+
+.intro,
+.reflection {
+  max-width: 65ch;
+}
+
+/* to kolonner på PC, én på mobil – flex-wrap ordner det uten @media */
+.sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+  margin-top: var(--space-m);
+  padding-top: 20px;
+  border-top: 1px solid rgb(90 42 34 / .15);
+}
+
+.section {
+  flex: 1 1 280px;
+}
+
+.section h4 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-accent-dark);
+  margin-bottom: 6px;
+}
+
+.section ul {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reflection {
+  margin-top: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  font-family: var(--font-mono);
+  font-size: .75rem;
+}
+
+.tags li {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: var(--color-bg-light);
+}
+
+.link {
+  display: inline-block;
+  margin-top: 20px;
+  font-family: var(--font-mono);
+  font-size: .85rem;
+  color: var(--color-accent-dark);
+}
+
+.link:hover {
+  color: var(--color-text);
+}
