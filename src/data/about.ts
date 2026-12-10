@@ -3,7 +3,7 @@
 export const aboutText: string[] = [
   'Jeg går fjerde året på informatikk ved NTNU. Der tar jeg emner i interaksjonsdesign på masternivå mens jeg fullfører bachelorgraden.',
   'Interessen for programmering oppdaget jeg ganske sent. Det var faktisk på nattevakt i førstegangstjenesten at en venn fortalte meg om studiet. Jeg er kreativ og skapende, nysgjerrig på hvordan verden henger sammen, og opptatt av folkene rundt meg. Derfor var det ikke lett å velge retning etter videregående. Jeg ville finne noe som passet hele meg, og som ikke ble kjedelig i lengden, for jeg trives best når jeg lærer noe nytt. Da vennen min forklarte hvorfor han selv vurderte informatikk, skjønte jeg hvor godt det passet meg.',
-  'For meg handler programmering om å være kreativ og realfaglig på samme tid, og om å lage noe som faktisk fungerer for folk. Feltet er i stadig endring, og det er nesten bare en selv som setter grenser for hva man kan skape. Etter hvert har jeg beveget meg mer og mer mot brukersentrert interaksjonsdesign (overraskende for ingen). Der får jeg både bygge, designe og ha brukerne i fokus.',
+  'For meg handler programmering om å være kreativ og realfaglig på samme tid, og om å lage noe som faktisk fungerer for folk. Feltet er i stadig endring, og det er nesten bare en selv som setter grenser for hva man kan skape. Jeg trives best som fullstack-utvikler, der jeg får jobbe med alt fra API-er og databaser til det brukeren ser på skjermen. Samtidig har jeg et ekstra øye for brukersentrert design, fordi jeg vil at det jeg lager skal være godt å bruke, ikke bare fungere teknisk.',
   'Det er også derfor jeg ser etter en sommerjobb i 2027. Jeg vil få mer erfaring, se hvordan arbeidslivet faktisk er og hvor mye gode løsninger kan hjelpe andre, samtidig som jeg utvikler meg faglig. Dette er bare begynnelsen, og jeg gleder meg til å se hvor mye mer jeg kan lære, forstå og skape.',
 ]
 
@@ -33,16 +33,15 @@ export interface Role {
   when: string
   title: string
   text?: string
-  highlight?: 'current' | 'exchange'
+  highlight?: 'current'
 }
 
 // Nyeste øverst
 export const roles: Role[] = [
-  { when: '2026 – nå', title: 'Styremedlem, hovedstyret', text: 'Permittert fra Trivselskomiteen og FeminIT i mellomtiden.', highlight: 'current' },
-  { when: '2025 – 2026', title: 'Reisebyråansvarlig, Ekskursjonskomiteen' },
-  { when: 'høst 2025', title: 'Utveksling i Salerno', text: 'Ett semester informatikk i Sør-Italia.', highlight: 'exchange' },
-  { when: 'vår 2025', title: 'Leder, FeminIT' },
-  { when: '2024 – 2025', title: 'Økonomiansvarlig, FeminIT', text: 'Medlem av Bank- og økonomikomiteen.' },
-  { when: '2024 – 2025', title: 'Tillitsvalgt, Velkomstkomiteen', text: 'Fadderukene for nye informatikkstudenter.' },
-  { when: '2023 – nå', title: 'Trivselskomiteen og FeminIT', text: 'Mine første verv. Tidligere SoMe-ansvarlig i Trivselskomiteen.' },
+  { when: '2026 – nå', title: 'Hovedstyret, styremedlem', text: 'Permittert fra Trivselskomiteen og FeminIT i mellomtiden.', highlight: 'current' },
+  { when: '2025 – 2026', title: 'Ekskursjonskomiteen, reisebyråansvarlig' },
+  { when: 'vår 2025', title: 'FeminIT, leder' },
+  { when: '2024 – 2025', title: 'FeminIT, økonomiansvarlig', text: 'Medlem av Bank- og økonomikomiteen.' },
+  { when: '2024 – 2025', title: 'Velkomstkomiteen, tillitsvalgt', text: 'Fadderukene for nye informatikkstudenter.' },
+  { when: '2023 – nå', title: 'Trivselskomiteen og FeminIT', text: 'Mine første verv.' },
 ]

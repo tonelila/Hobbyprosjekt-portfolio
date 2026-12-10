@@ -1,7 +1,7 @@
 import styles from './Hero.module.css'
 import profilbilde from '../../assets/portrett-utsnitt.png'
 
-const skills = ['TypeScript', 'React', 'UX-design', 'Figma']
+const skills = ['Fullstack', 'TypeScript', 'React', 'Node.js', 'REST-API', 'SQL', 'UX-design']
 
 function Hero() {
   return (
@@ -15,7 +15,7 @@ function Hero() {
         Hei, jeg er <em>Tone-Lill.</em>
         </h1>
         <p className={styles.subtitle}>
-        Informatikkstudent på fjerde året ved NTNU, med fokus på interaksjonsdesign.
+        Informatikkstudent på fjerde året ved NTNU som jobber fullstack, fra React-grensesnitt til REST-API-er og autentisering, med ekstra fokus på interaksjonsdesign.
         </p>
         <ul className={styles.chips}>
           {skills.map((skill) => <li key={skill}>{skill}</li>)}

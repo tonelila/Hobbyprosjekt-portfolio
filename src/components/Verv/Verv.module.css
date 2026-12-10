@@ -56,7 +56,6 @@
 }
 
 .dot[data-highlight="current"]  { background: var(--color-accent); }
-.dot[data-highlight="exchange"] { background: var(--color-sage); }
 
 .when {
   font-family: var(--font-mono);

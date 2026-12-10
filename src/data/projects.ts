@@ -38,24 +38,26 @@ export const folders: FolderData[] = [
         meta: '2026 · Joanneum Research HEALTH',
         title: 'Bacheloroppgave: Helsedata-app for østerrikske innbyggere',
         intro:
-          'Helsedata er ofte spredt på mange ulike steder, og det kan gjøre det vanskelig å få oversikt over sin egen helse. Derfor utviklet vi, i samarbeid med Joanneum Research HEALTH, en proof-of-concept for en mobilapp der folk kan utforske sine egne helsedata, sammenligne dem med resten av befolkningen og bestemme hva de deler med helsepersonell. Appen henter dataene fra forskningsplattformen PreNUDGE, og skal gjøre det lettere å forstå egen helse. Arbeidet ble akseptert som poster på dHealth-konferansen i Wien i mai 2026.',
+          'Helsedata er ofte spredt på mange ulike steder, og det kan gjøre det vanskelig å få oversikt over sin egen helse. Derfor utviklet vi, i samarbeid med Joanneum Research HEALTH, en proof-of-concept for en mobilapp der folk kan utforske sine egne helsedata, sammenligne dem med resten av befolkningen og bestemme hva de deler med helsepersonell. Appen henter dataene fra forskningsplattformen PreNUDGE, og skal gjøre det lettere å forstå egen helse. Arbeidet ble publisert og presentert som poster på dHealth-konferansen i Wien i mai 2026.',
         sections: [
-          {
-            heading: 'Min rolle',
-            text: 'Én av to lead designere: skisser, design og prototyper i Figma, og gjennomføring av brukertester. Jeg bidro også i frontend-utviklingen.',
-          },
-          {
-            heading: 'Team og metode',
-            text: 'Sju personer i et Scrum-team over 15 uker, med brukertesting på iOS og Android.',
-          },
           {
             heading: 'Teknisk',
             list: [
               'Mobilapp i React Native/Expo med Expo Router og NativeWind',
-              'Backend-API i Fastify med Keycloak-autentisering (OAuth 2.0 / OpenID Connect)',
+              'Backend-API i Fastify med REST-endepunkter og OpenAPI-dokumentasjon',
+              'Autentisering med Keycloak (OAuth 2.0 / OpenID Connect, JWT/JWKS)',
+              'Flerspråklig støtte med i18next',
               'Kryptert deling av helsedata via QR-kode (SHL-integrasjon)',
               'Kobling mot PreNUDGE-plattformen via REST-API-er',
             ],
+          },
+          {
+            heading: 'Min rolle',
+            text: 'Én av to lead designere og utvikler i frontend. Siden vi bygde hele løsningen sammen som team, jobbet jeg tett på tvers av lagene og fikk god innsikt i hvordan frontend, backend og autentisering henger sammen.',
+          },
+          {
+            heading: 'Team og metode',
+            text: 'Sju personer i et Scrum-team over 15 uker, i samarbeid med en internasjonal kunde og med brukertesting på iOS og Android.',
           },
         ],
         reflection:
